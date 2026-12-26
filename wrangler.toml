@@ -1,0 +1,4 @@
+# Cloudflare Pages settings (free plan). Used for local testing with `npx wrangler pages dev`.
+name = "shadowseller"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"

@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local testing. Never commit the real file.
+DARAZ_APP_KEY=
+DARAZ_APP_SECRET=
+SESSION_SECRET=
+# Optional, Pakistan is the default:
+# DARAZ_API_BASE=https://api.daraz.pk/rest
+# DARAZ_AUTH_BASE=https://api.daraz.pk/oauth
